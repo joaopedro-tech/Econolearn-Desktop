@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<BorderPane fx:id="painelPrincipal" prefHeight="500.0" prefWidth="700.0" stylesheets="@css/dashboard.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.edu.tds.econolearn.DashboardController">
+
+    <left>
+        <AnchorPane minHeight="900.0" minWidth="280.0" prefHeight="900.0" prefWidth="308.0" styleClass="sidebar">
+            <children>
+
+                <FontIcon iconColor="#D4AF37" iconLiteral="fas-store" iconSize="75" layoutX="95" layoutY="100" />
+                <Text fill="#D4AF37" layoutX="45" layoutY="170" text="Dashboard">
+                    <font>
+                        <Font size="30" />
+                    </font>
+                </Text>
+
+                <Button layoutX="20" layoutY="240" onAction="#abrirUsuarios" prefWidth="230" styleClass="menu-button" text="Usuários">
+                    <graphic>
+                        <FontIcon iconColor="#D4AF37" iconLiteral="fas-users" iconSize="20" />
+                    </graphic>
+                </Button>
+
+                <Button layoutX="20" layoutY="300" onAction="#abrirCursos" prefWidth="230" styleClass="menu-button" text="Cursos">
+                    <graphic>
+                        <FontIcon iconColor="#D4AF37" iconLiteral="fas-book" iconSize="20" />
+                    </graphic>
+                </Button>
+
+                <Button layoutX="20" layoutY="360" prefWidth="230" styleClass="menu-button" text="Jogos">
+                    <graphic>
+                        <FontIcon iconColor="#D4AF37" iconLiteral="fas-gamepad" iconSize="20" />
+                    </graphic>
+                </Button>
+
+                <Button layoutX="40" layoutY="780" onAction="#logout" prefWidth="190" styleClass="logout-button" text="Logout">
+                    <graphic>
+                        <FontIcon iconColor="WHITE" iconLiteral="fas-sign-out-alt" iconSize="20" />
+                    </graphic>
+                </Button>
+
+            </children>
+        </AnchorPane>
+    </left>
+
+    <center>
+        <AnchorPane minHeight="500.0" minWidth="700.0" prefHeight="500.0" prefWidth="700.0" styleClass="dashboard-background">
+            <children>
+      
+                <AnchorPane layoutX="53.0" layoutY="54.0" onMouseClicked="#abrirUsuarios" prefHeight="250.0" prefWidth="300.0" styleClass="card">
+                    <children>
+                        <FontIcon iconColor="#D4AF37" iconLiteral="fas-users" iconSize="90" layoutX="106.0" layoutY="127.0" />
+                        <Text layoutX="95" layoutY="190" styleClass="card-title" text="Usuários" />
+                        <Text layoutX="50" layoutY="230" styleClass="card-subtitle" text="Gerencie usuários do sistema" />
+                    </children>
+                </AnchorPane>
+
+                <AnchorPane layoutX="389.0" layoutY="54.0" onMouseClicked="#abrirCursos" prefHeight="250.0" prefWidth="300.0" styleClass="card">
+                    <children>
+                        <FontIcon iconColor="#D4AF37" iconLiteral="fas-book" iconSize="90" layoutX="126.0" layoutY="129.0" />
+                        <Text layoutX="115" layoutY="190" styleClass="card-title" text="Cursos" />
+                        <Text layoutX="60" layoutY="230" styleClass="card-subtitle" text="Gerenciamento de cursos" />
+                    </children>
+                </AnchorPane>
+
+                <AnchorPane layoutX="48.0" layoutY="388.0" prefHeight="250.0" prefWidth="300.0" styleClass="card">
+                    <children>
+                        <FontIcon iconColor="#D4AF37" iconLiteral="fas-gamepad" iconSize="90" layoutX="111.0" layoutY="102.0" />
+                        <Text layoutX="130" layoutY="190" styleClass="card-title" text="Jogos" />
+                        <Text layoutX="65" layoutY="230" styleClass="card-subtitle" text="Gerenciamento de jogos" />
+                    </children>
+                </AnchorPane>
+
+            </children>
+        </AnchorPane>
+    </center>
+
+</BorderPane>

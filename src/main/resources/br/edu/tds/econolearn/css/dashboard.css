@@ -1,0 +1,116 @@
+.root {
+    -fx-font-family: "Arial";
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    -fx-background-color: linear-gradient(
+        to bottom,
+        #102b14,
+        #08170a 
+    );
+}
+
+/* =========================
+   BOTÕES MENU
+========================= */
+
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #D4AF37;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER-LEFT;
+    -fx-graphic-text-gap: 15;
+    -fx-padding: 15 20 15 20;
+}
+
+.menu-button:hover {
+    -fx-background-color: rgba(212, 175, 55, 0.15);
+    -fx-background-radius: 12;
+}
+
+/* =========================
+   BOTÃO LOGOUT SIDEBAR
+========================= */
+
+.logout-button {
+    -fx-background-color: #e53935;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-background-radius: 12;
+    -fx-padding: 12 20 12 20;
+}
+
+.logout-button:hover {
+    -fx-background-color: #c62828;
+}
+
+/* =========================
+   BACKGROUND DASHBOARD
+========================= */
+
+.dashboard-background {
+    -fx-background-color: #f4f6f9;
+}
+
+/* =========================
+   CARDS PADRÃO
+========================= */
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 25;
+    -fx-cursor: hand;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 3, 3);
+}
+
+.card:hover {
+    -fx-scale-x: 1.04;
+    -fx-scale-y: 1.04;
+    -fx-background-color: #fbf8e8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.30), 25, 0, 5, 5);
+}
+
+.card-title {
+    -fx-fill: #D4AF37;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.card-subtitle {
+    -fx-fill: #777777;
+    -fx-font-size: 16px;
+}
+
+/* =========================
+   NOVO: CARD LOGOUT (PAINEL)
+========================= */
+
+.card-logout {
+    -fx-background-color: white;
+    -fx-background-radius: 25;
+    -fx-cursor: hand;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 3, 3);
+}
+
+.card-logout:hover {
+    -fx-scale-x: 1.04;
+    -fx-scale-y: 1.04;
+    -fx-background-color: #ffebee; /* Fundo levemente avermelhado no hover */
+    -fx-effect: dropshadow(gaussian, rgba(229,57,53,0.25), 25, 0, 5, 5);
+}
+
+.card-title-logout {
+    -fx-fill: #e53935; /* Texto Vermelho */
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}

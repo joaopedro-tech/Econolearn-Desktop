@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: #006400;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.edu.tds.econolearn.TelaGerenciamentoModulosController">
+   <children>
+      <Text fx:id="lblNomeCurso" fill="#ffffff91" layoutX="50.0" layoutY="52.0" smooth="false" strokeType="OUTSIDE" strokeWidth="0.0" text="Gerenciamento de Módulos" wrappingWidth="600.0">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Text>
+      
+      <TableView fx:id="tabelaModulos" layoutY="84.0" prefHeight="320.0" prefWidth="700.0">
+        <columns>
+          <TableColumn fx:id="colOrdem" prefWidth="90.0" text="Ordem" />
+          <TableColumn fx:id="colTitulo" prefWidth="260.0" text="Título" />
+          <TableColumn fx:id="colVideoUrl" prefWidth="349.0" text="URL do Vídeo" />
+        </columns>
+      </TableView>
+      
+      <Button layoutX="35.0" layoutY="430.0" mnemonicParsing="false" onAction="#voltarParaCursos" style="-fx-background-color: #6c757d;" text="← Voltar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      
+      <Button layoutX="165.0" layoutY="430.0" mnemonicParsing="false" onAction="#abrirFormularioCadastroModulo" style="-fx-background-color: #0598ff;" text="Novo Módulo" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      
+      <Button layoutX="325.0" layoutY="430.0" mnemonicParsing="false" onAction="#editarModuloSelecionado" style="-fx-background-color: #ffa500;" text="Editar Selecionado" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+
+      <Button layoutX="520.0" layoutY="430.0" mnemonicParsing="false" onAction="#excluirModuloSelecionado" style="-fx-background-color: #ff3333;" text="Excluir Módulo" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

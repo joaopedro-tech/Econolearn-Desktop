@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.edu.tds.econolearn.TelaCadastroModuloController">
+   <children>
+      <AnchorPane prefHeight="500.0" prefWidth="220.0" style="-fx-background-color: #006400;">
+         <children>
+            <Text fill="WHITE" layoutX="21.0" layoutY="234.0" strokeType="OUTSIDE" strokeWidth="0.0" text="EconoLearn"  wrappingWidth="178.0">
+               <font>
+                  <Font name="System Bold" size="28.0" />
+               </font>
+            </Text>
+            <Text fill="#ffffff91" layoutX="21.0" layoutY="263.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Conteúdo Programático"  wrappingWidth="178.0">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </AnchorPane>
+
+      <Text fx:id="lblTelaEditarModulo" fill="#006400" layoutX="260.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cadastrar Módulo">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Text>
+
+      <Text fill="#006400" layoutX="260.0" layoutY="105.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sequência Módulo:">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtOrdem" layoutX="260.0" layoutY="112.0" prefHeight="30.0" prefWidth="120.0" promptText="Ex: 1" style="-fx-background-color: transparent; -fx-border-color: #006400; -fx-border-width: 0 0 3 0;" />
+
+      <Text fill="#006400" layoutX="400.0" layoutY="105.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Título do Módulo:">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtTituloModulo" layoutX="400.0" layoutY="112.0" prefHeight="30.0" prefWidth="260.0" promptText="Ex: Introdução ao Tesouro Direto" style="-fx-background-color: transparent; -fx-border-color: #006400; -fx-border-width: 0 0 3 0;" />
+
+      <Text fill="#006400" layoutX="260.0" layoutY="185.0" strokeType="OUTSIDE" strokeWidth="0.0" text="URL do Vídeo da Aula:">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtVideoUrl" layoutX="260.0" layoutY="192.0" prefHeight="30.0" prefWidth="400.0" promptText="Ex: https://youtube.com/embed/..." style="-fx-background-color: transparent; -fx-border-color: #006400; -fx-border-width: 0 0 3 0;" />
+
+      <Text fill="#006400" layoutX="260.0" layoutY="265.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Descrição detalhada do Módulo:">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Text>
+      <TextArea fx:id="txtDescricaoModulo" layoutX="260.0" layoutY="272.0" prefHeight="120.0" prefWidth="400.0" promptText="Escreva aqui o resumo do que será aprendido neste módulo..." style="-fx-border-color: #006400;" wrapText="true" />
+
+      <Button fx:id="btnSalvar" layoutX="410.0" layoutY="430.0" mnemonicParsing="false" onAction="#salvarModulo" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: #006400;" text="Salvar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      
+      <Button layoutX="540.0" layoutY="430.0" mnemonicParsing="false" onAction="#voltar" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #6c757d;" text="Cancelar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
